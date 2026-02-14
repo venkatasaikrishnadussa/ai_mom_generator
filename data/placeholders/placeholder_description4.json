@@ -1,0 +1,13 @@
+{
+  "session_title": "Official title or theme of the meeting session.",
+  "meeting_date": "Date the session was held.",
+  "meeting_location": "Venue or platform of the meeting.",
+  "presiding_officer": "Name and title of the person presiding over the meeting.",
+  "member_states": "List of participating member states or delegations.",
+  "opening_remarks": "Summary of introductory statements made at the start of the meeting.",
+  "agenda_discussions": "Structured summary of discussions for each agenda item.",
+  "delegate_statements": "Key statements or positions expressed by major speakers or delegations.",
+  "resolutions": "Decisions, resolutions, or formal outcomes adopted during the meeting.",
+  "actionable_outcomes": "Specific actions or follow-up steps resulting from the meeting.",
+  "closing_remarks": "Summary of concluding statements made before adjournment."
+}

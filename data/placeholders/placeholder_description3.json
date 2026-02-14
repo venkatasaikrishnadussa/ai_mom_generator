@@ -1,0 +1,15 @@
+{
+  "meeting_title": "Official title or subject of the meeting.",
+  "meeting_date": "Date on which the meeting was conducted.",
+  "meeting_time": "Time the meeting started.",
+  "meeting_location": "Physical or virtual location of the meeting.",
+  "facilitator": "Person responsible for leading or facilitating the meeting.",
+  "note_taker": "Person assigned to record the meeting minutes.",
+  "participants": "List of all attendees present at the meeting.",
+  "agenda_items": "Ordered list of agenda points discussed during the meeting.",
+  "discussion_summary": "Overall summary of discussions across all agenda items.",
+  "decisions_list": "Bullet-point list of key decisions taken during the meeting.",
+  "action_items_rows": "Table rows containing action description, owner, deadline, and status.",
+  "risks_issues": "Any risks, concerns, or unresolved issues mentioned in the meeting.",
+  "next_steps": "Summary of next steps or follow-up actions agreed upon."
+}

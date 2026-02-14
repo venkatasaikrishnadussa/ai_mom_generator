@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Meeting Minutes</title>
+    <style>
+      body {
+        font-family: Calibri, sans-serif;
+        margin: 40px;
+      }
+      h2 {
+        background: #f2f2f2;
+        padding: 8px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+      td,
+      th {
+        border: 1px solid #999;
+        padding: 8px;
+      }
+      th {
+        background: #e6e6e6;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Meeting Information</h2>
+    <table>
+      <tr>
+        <th>Meeting Title</th>
+        <td>{{meeting_title}}</td>
+      </tr>
+      <tr>
+        <th>Date</th>
+        <td>{{meeting_date}}</td>
+      </tr>
+      <tr>
+        <th>Time</th>
+        <td>{{meeting_time}}</td>
+      </tr>
+      <tr>
+        <th>Location</th>
+        <td>{{meeting_location}}</td>
+      </tr>
+      <tr>
+        <th>Facilitator</th>
+        <td>{{facilitator}}</td>
+      </tr>
+      <tr>
+        <th>Note Taker</th>
+        <td>{{note_taker}}</td>
+      </tr>
+    </table>
+
+    <h2>Participants</h2>
+    <p>{{participants}}</p>
+
+    <h2>Agenda Items</h2>
+    <ol>
+      {{agenda_items}}
+    </ol>
+
+    <h2>Discussion Summary</h2>
+    <p>{{discussion_summary}}</p>
+
+    <h2>Key Decisions</h2>
+    <ul>
+      {{decisions_list}}
+    </ul>
+
+    <h2>Action Items</h2>
+    <table>
+      <tr>
+        <th>Task</th>
+        <th>Owner</th>
+        <th>Deadline</th>
+        <th>Status</th>
+      </tr>
+      {{action_items_rows}}
+    </table>
+
+    <h2>Risks or Issues</h2>
+    <p>{{risks_issues}}</p>
+
+    <h2>Next Steps</h2>
+    <p>{{next_steps}}</p>
+  </body>
+</html>

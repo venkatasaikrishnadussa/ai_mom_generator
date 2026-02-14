@@ -1,0 +1,19 @@
+{
+  "meeting_title": "Official name or topic of the meeting.",
+  "meeting_date": "Date on which the meeting occurred.",
+  "meeting_time": "Start time of the meeting.",
+  "meeting_location": "Location or virtual platform used for the meeting.",
+  "chairperson": "Person responsible for leading the meeting.",
+  "present_members": "List of members or participants who attended the meeting.",
+  "absent_members": "List of members who were expected but absent.",
+  "agenda_overview": "High-level overview of the meeting agenda.",
+  "agenda1_discussion": "Summary of discussions related to agenda item 1.",
+  "agenda2_discussion": "Summary of discussions related to agenda item 2.",
+  "agenda3_discussion": "Summary of discussions related to agenda item 3.",
+  "key_decisions": "Bullet list of major decisions taken during the meeting.",
+  "action_items_rows": "Structured rows containing action ID, description, owner, priority, due date, and status.",
+  "risks_concerns": "List or summary of risks, concerns, or blockers identified.",
+  "follow_up_items": "Items requiring follow-up actions or further discussion.",
+  "outcome_summary": "Overall summary of meeting outcomes and conclusions.",
+  "next_meeting_details": "Information about the next meeting, including date, time, or purpose."
+}

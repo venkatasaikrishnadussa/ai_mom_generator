@@ -1,0 +1,12 @@
+{
+  "meeting_date": "Date on which the meeting took place.",
+  "meeting_time": "Start time of the meeting.",
+  "meeting_location": "Location or platform where the meeting was held.",
+  "chairperson": "Name and designation of the person who chaired the meeting.",
+  "attendees_list": "List of all participants who attended the meeting.",
+  "agenda_summary": "Short summary of the meeting agenda or main topics.",
+  "discussion_summary": "Concise summary of key discussion points.",
+  "decisions": "List or paragraph describing decisions made during the meeting.",
+  "action_items": "List of tasks assigned during the meeting along with responsible persons if mentioned.",
+  "next_meeting_details": "Information about the next scheduled meeting, if mentioned."
+}

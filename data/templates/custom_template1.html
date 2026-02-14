@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Minutes of Meeting</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+      }
+      h2 {
+        border-bottom: 2px solid #333;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+      td,
+      th {
+        border: 1px solid #ccc;
+        padding: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Minutes of Meeting</h2>
+
+    <table>
+      <tr>
+        <th>Date</th>
+        <td>{{meeting_date}}</td>
+      </tr>
+      <tr>
+        <th>Time</th>
+        <td>{{meeting_time}}</td>
+      </tr>
+      <tr>
+        <th>Location</th>
+        <td>{{meeting_location}}</td>
+      </tr>
+      <tr>
+        <th>Chairperson</th>
+        <td>{{chairperson}}</td>
+      </tr>
+    </table>
+
+    <h3>Attendees</h3>
+    <p>{{attendees_list}}</p>
+
+    <h3>Agenda</h3>
+    <p>{{agenda_summary}}</p>
+
+    <h3>Key Discussion Points</h3>
+    <p>{{discussion_summary}}</p>
+
+    <h3>Decisions Made</h3>
+    <p>{{decisions}}</p>
+
+    <h3>Action Items</h3>
+    <p>{{action_items}}</p>
+
+    <h3>Next Meeting</h3>
+    <p>{{next_meeting_details}}</p>
+  </body>
+</html>

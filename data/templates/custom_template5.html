@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Comprehensive Meeting Minutes</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h2 { background: #333; color: white; padding: 6px; }
+        h3 { color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        td, th { border: 1px solid #ccc; padding: 8px; }
+    </style>
+</head>
+<body>
+
+<h2>1. Meeting Overview</h2>
+<table>
+    <tr><th>Meeting Title</th><td>{{meeting_title}}</td></tr>
+    <tr><th>Date</th><td>{{meeting_date}}</td></tr>
+    <tr><th>Time</th><td>{{meeting_time}}</td></tr>
+    <tr><th>Location</th><td>{{meeting_location}}</td></tr>
+    <tr><th>Chairperson</th><td>{{chairperson}}</td></tr>
+</table>
+
+<h2>2. Attendance</h2>
+<h3>Present</h3>
+<p>{{present_members}}</p>
+
+<h3>Absent</h3>
+<p>{{absent_members}}</p>
+
+<h2>3. Agenda Overview</h2>
+<p>{{agenda_overview}}</p>
+
+<h2>4. Detailed Discussion by Agenda Item</h2>
+<h3>Item 1</h3>
+<p>{{agenda1_discussion}}</p>
+
+<h3>Item 2</h3>
+<p>{{agenda2_discussion}}</p>
+
+<h3>Item 3</h3>
+<p>{{agenda3_discussion}}</p>
+
+<h2>5. Key Decisions</h2>
+<ul>
+    {{key_decisions}}
+</ul>
+
+<h2>6. Action Items</h2>
+<table>
+    <tr>
+        <th>Action ID</th>
+        <th>Description</th>
+        <th>Owner</th>
+        <th>Priority</th>
+        <th>Due Date</th>
+        <th>Status</th>
+    </tr>
+    {{action_items_rows}}
+</table>
+
+<h2>7. Risks and Concerns</h2>
+<p>{{risks_concerns}}</p>
+
+<h2>8. Follow-up Items</h2>
+<p>{{follow_up_items}}</p>
+
+<h2>9. Summary of Outcomes</h2>
+<p>{{outcome_summary}}</p>
+
+<h2>10. Next Meeting</hh2>
+<p>{{next_meeting_details}}</p>
+
+</body>
+</html>
